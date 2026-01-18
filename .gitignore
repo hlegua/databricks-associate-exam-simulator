@@ -1,0 +1,63 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# ===============================
+# Virtualenv / tooling
+# ===============================
+pip-wheel-metadata/
+.python-version
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Logs / temporales
+# ===============================
+*.log
+*.tmp
+*.bak
+
+# ===============================
+# DATA
+# Ignorar todos los JSON salvo el batch oficial de ejemplo
+# ===============================
+data/*.json
+!data/batch_50.json
+
+# ===============================
+# DATABASE
+# ===============================
+# En este proyecto SÍ se sube la base de datos principal
+# porque es data de estudio y permite correr la app out-of-the-box
+# (si en algún fork no se desea subir DB, basta con agregarla aquí)
+# db/databricks_exam.db
+
+# ===============================
+# Tests / coverage
+# ===============================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ===============================
+# Build / dist
+# ===============================
+build/
+dist/
+*.egg-info/
+readme.md_ORG

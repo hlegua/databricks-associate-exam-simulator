@@ -1,0 +1,162 @@
+[
+    {
+      "topic": "Data Governance & Quality",
+      "test_number": 1,
+      "q": "¿Qué herramienta de Databricks permite migrar tablas existentes del Hive Metastore (Legacy) hacia Unity Catalog de forma automatizada?",
+      "code": null,
+      "opts": {
+        "1": "Unity Catalog Explorer",
+        "2": "SYNC METASTORE command",
+        "3": "UCX (Unity Catalog Migration Toolkit)",
+        "4": "COPY INTO Unity Catalog",
+        "5": "ALTER TABLE UPGRADE"
+      },
+      "ans": "3",
+      "exp": "UCX es una utilidad de código abierto proporcionada por Databricks para ayudar a automatizar la migración de identidades y tablas del catálogo heredado al catálogo unificado.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Databricks Intelligence Platform",
+      "test_number": 1,
+      "q": "En el contexto de la IA dentro de Unity Catalog, ¿qué permite la 'Gobernanza de Modelos'?",
+      "code": null,
+      "opts": {
+        "1": "Ejecutar modelos de Python más rápido.",
+        "2": "Gestionar el ciclo de vida, permisos y linaje de los modelos registrados (MLflow) de la misma forma que se gestionan las tablas.",
+        "3": "Cifrar el código del modelo.",
+        "4": "Convertir modelos en tablas Delta.",
+        "5": "Ocultar los hiperparámetros de los usuarios."
+      },
+      "ans": "2",
+      "exp": "Unity Catalog extiende la gobernanza a los modelos de Machine Learning, permitiendo ver quién creó un modelo, con qué datos se entrenó y quién tiene permiso para usarlo.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Databricks Intelligence Platform",
+      "test_number": 1,
+      "q": "¿Cuál es la función del 'System Catalog' (catálogo `system`) en Unity Catalog?",
+      "code": null,
+      "opts": {
+        "1": "Almacenar archivos del sistema operativo.",
+        "2": "Contener tablas de metadatos sobre el uso del workspace, facturación (billing), linaje y registros de auditoría de toda la cuenta.",
+        "3": "Guardar las contraseñas de administrador.",
+        "4": "Es donde residen las tablas temporales.",
+        "5": "No es accesible para los usuarios."
+      },
+      "ans": "2",
+      "exp": "El catálogo de sistema centraliza la telemetría y metadatos operativos, permitiendo a los ingenieros monitorear costos y accesos mediante SQL.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Databricks Intelligence Platform",
+      "test_number": 1,
+      "q": "Se desea restringir que un cluster solo pueda acceder a datos dentro de Unity Catalog y no tenga acceso directo a las credenciales de la nube del trabajador. ¿Qué 'Access Mode' debe seleccionarse?",
+      "code": null,
+      "opts": {
+        "1": "No-isolation",
+        "2": "Single User (con aislamiento habilitado) o Shared.",
+        "3": "Legacy Mode",
+        "4": "Standard",
+        "5": "High Concurrency"
+      },
+      "ans": "2",
+      "exp": "Los modos Single User y Shared con aislamiento de Unity Catalog son los únicos que garantizan el cumplimiento de las políticas de seguridad de UC.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Data Governance & Quality",
+      "test_number": 1,
+      "q": "¿Cómo se define el 'Lineage' (linaje) de datos en Databricks Unity Catalog?",
+      "code": null,
+      "opts": {
+        "1": "Una lista de usuarios que tienen acceso a la tabla.",
+        "2": "El historial de versiones de una tabla Delta.",
+        "3": "La trazabilidad automática que muestra el flujo de los datos desde el origen hasta el destino final, incluyendo tablas y columnas.",
+        "4": "Un diagrama de la red de la nube.",
+        "5": "La jerarquía de catálogos y esquemas."
+      },
+      "ans": "3",
+      "exp": "Unity Catalog captura el linaje a nivel de tabla y columna automáticamente para todas las operaciones de SQL y Python ejecutadas en clusters compatibles.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Databricks Intelligence Platform",
+      "test_number": 1,
+      "q": "Un administrador quiere habilitar el acceso a un Workspace solo desde el rango de IPs de la oficina. ¿Qué característica debe configurar?",
+      "code": null,
+      "opts": {
+        "1": "Unity Catalog ACLs",
+        "2": "IP Access Lists",
+        "3": "Firewall de SQL Warehouse",
+        "4": "Storage Credentials",
+        "5": "VPN Gateway"
+      },
+      "ans": "2",
+      "exp": "IP Access Lists permiten restringir el acceso al plano de control de Databricks basándose en direcciones IP específicas o rangos CIDR.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Data Governance & Quality",
+      "test_number": 1,
+      "q": "En el contexto de Delta Sharing, ¿qué es un 'Share-to-Share' (o Cross-Metastore sharing)?",
+      "code": null,
+      "opts": {
+        "1": "Copiar datos entre dos tablas del mismo esquema.",
+        "2": "Compartir datos entre diferentes Metastores de Unity Catalog dentro de la misma organización de forma nativa.",
+        "3": "Exportar datos a un FTP compartido.",
+        "4": "Sincronizar dos Workspaces de diferentes nubes.",
+        "5": "No existe tal funcionalidad."
+      },
+      "ans": "2",
+      "exp": "Delta Sharing permite la colaboración fluida entre diferentes regiones y metastores de una misma empresa sin necesidad de protocolos de intercambio de archivos.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Databricks Intelligence Platform",
+      "test_number": 1,
+      "q": "¿Cuál es el beneficio de usar 'Workload Tagging' en la configuración de un cluster?",
+      "code": null,
+      "opts": {
+        "1": "Mejorar la velocidad de Spark.",
+        "2": "Etiquetar recursos de cómputo para realizar un seguimiento preciso de los costos (attribution) por departamento o proyecto en la factura de la nube.",
+        "3": "Clasificar los datos como sensibles.",
+        "4": "Asignar prioridades a las tareas de Spark.",
+        "5": "Activar el auto-escalado dinámico."
+      },
+      "ans": "2",
+      "exp": "Las etiquetas (tags) se propagan a los recursos de la nube (instancias EC2/VMs), lo que facilita la gestión financiera del Lakehouse.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Databricks Intelligence Platform",
+      "test_number": 1,
+      "q": "Se desea implementar un control de acceso donde un usuario solo pueda ver el resultado de una agregación, pero no los datos individuales. ¿Qué enfoque es el más seguro en Unity Catalog?",
+      "code": null,
+      "opts": {
+        "1": "Darle permiso USAGE pero no SELECT.",
+        "2": "Crear una vista (View) que realice la agregación y dar permiso SELECT solo sobre la vista, no sobre la tabla base.",
+        "3": "Usar un cluster de un solo nodo.",
+        "4": "Cifrar los datos base.",
+        "5": "Poner la tabla en un catálogo diferente."
+      },
+      "ans": "2",
+      "exp": "Las vistas son el mecanismo estándar para proporcionar acceso controlado y transformado a los datos sin exponer la fuente original.",
+      "source_batch": "batch_50.json"
+    },
+    {
+      "topic": "Databricks Intelligence Platform",
+      "test_number": 1,
+      "q": "¿Qué componente de Databricks es responsable de la gestión de identidades, autenticación SSO y aprovisionamiento de SCIM a nivel de cuenta?",
+      "code": null,
+      "opts": {
+        "1": "Workspace Admin Console",
+        "2": "Unity Catalog Metastore",
+        "3": "Databricks Account Console",
+        "4": "SQL Warehouse Settings",
+        "5": "Cluster Policies"
+      },
+      "ans": "3",
+      "exp": "La Account Console es el centro de mando para la administración global de identidades y la configuración de seguridad transversal a todos los Workspaces.",
+      "source_batch": "batch_50.json"
+    }
+  ]
