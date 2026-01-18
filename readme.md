@@ -16,22 +16,29 @@ Si acabas de clonar el repositorio o es la primera vez que despliegas el proyect
 
 ### A. Crear el Entorno Virtual
 
-Windows (PowerShell):
-    python -m venv venv
-
-Mac / Linux:
-    python3 -m venv venv
+- **Windows:** 
+  ```powershell
+  python -m venv venv
+  ```
+- **Mac/Linux:** 
+  ```bash
+  python3 -m venv venv
+  ```
 
 ### B. Activar el Entorno Virtual
 
-Windows (PowerShell):
-    .\venv\Scripts\Activate.ps1
-
-Windows (CMD):
-    .\venv\Scripts\activate.bat
-
-Mac / Linux:
-    source venv/bin/activate
+- **Windows (PowerShell):** 
+  ```powershell
+  .\venv\Scripts\Activate.ps1
+  ```
+- **Windows (CMD):** 
+   ```cmd
+  .\venv\Scripts\activate.bat
+  ```
+- **Mac/Linux:** 
+  ```bash
+  source venv/bin/activate
+  ```
 
 ### C. Instalar Dependencias
     pip install -r requirements.txt
@@ -261,3 +268,5 @@ Esto permite:
 
 Objetivo final:
 Entrenar como si el examen fuera mañana.
+
+- **Visualización Técnica:** Se recomienda la extensión **SQLite Viewer** en VS Code para auditar las tablas directamente sobre el archivo `.db`.
